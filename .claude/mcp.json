@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/sse?projectRef=avlwrivsajfuahdxfoww",
+      "headers": {
+        "Authorization": "Bearer sbp_91a0552c9e0525b66c0111a53d29d0091e97b838"
+      }
+    }
+  }
+}
